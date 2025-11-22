@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="logo"></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Our Profile</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#message-us">Message Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    
+    <header>
+        <h1 id="greeting">Hi, Welcome To Website</h1>
+        <p>Ini adalah website pertama saya</p>
+    </header>
+    
+    <p class="visitor"></p>
+    <div class="empty-space"></div>
+    
+    <hr>
+    
+    <section id="headquarters">
+        <h2>Our Headquarter</h2>
+        <div class="hq-container">
+            <div class="hq-item">
+                <div class="circle"></div>
+                <p>Jakarta</p>
+            </div>
+            <div class="hq-item">
+                <div class="circle"></div>
+                <p>Bandung</p>
+            </div>
+            <div class="hq-item">
+                <div class="circle"></div>
+                <p>Surabaya</p>
+            </div>
+        </div>
+    </section>
+    
+    <hr>
+    
+    <section id="message-us">
+        <h2>Message Us</h2>
+        <div class="form-container">
+            <form id="message-form">
+                <label>Nama :</label>
+                <input type="text" id="name" placeholder="Nama" required>
+                
+                <label>Tanggal Lahir :</label>
+                <input type="date" id="birthdate" value="Tanggal Lahir" required>
+                
+                <label>Jenis Kelamin :</label>
+                <input type="radio" id="male" name="gender" value="Laki-Laki" required>
+                <label for="male">Laki-Laki</label>
+                <input type="radio" id="female" name="gender" value="Perempuan" required>
+                <label for="female">Perempuan</label>
+                
+                <label>Pesan :</label>
+                <textarea id="message" placeholder="Pesan" required></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+            <div class="form-result">
+                <p id="current-time">Current Time: </p>
+                <p>Nama: </p>
+                <p>Tanggal Lahir: </p>
+                <p>Jenis Kelamin: </p>
+                <p>Pesan: </p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>Created by RevoU</footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

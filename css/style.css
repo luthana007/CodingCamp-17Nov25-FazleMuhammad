@@ -1,0 +1,37 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: white; }
+.top-bar { display: flex; align-items: center; justify-content: space-between; padding: 10px; background: white; }
+.logo { background: yellow; background-image: url(https://cdn.brandfetch.io/idOlCxDOEn/w/180/h/180/theme/light/logo.png?c=1bxid64Mup7aczewSAYMX&t=1756870049281); border-radius: 100%; width: 160px; height: 160px;}
+nav ul { list-style: none; display: flex; margin: 0; padding: 0; }
+nav li { margin: 0 5px; border: 1px solid gray; padding: 5px 10px; background: white; }
+nav a { text-decoration: none; color: black; }
+header { padding: 20px 20px 0; }
+#greeting { font-size: 24px; margin: 0; }
+header p { margin: 5px 0 0; font-size: 14px; }
+.visitor { text-align: center; font-size: 14px; margin: 20px 0; }
+.empty-space { height: 150px; } 
+hr { border: 0; height: 1px; background: gray; margin: 20px 0; }
+#headquarters { padding: 20px; }
+#headquarters h2 { margin-left: 20px; font-size: 20px; }
+.hq-container { display: flex; justify-content: space-around; }
+.hq-item { text-align: center; }
+.circle { width: 80px; height: 80px; border-radius: 50%; border: 1px solid gray; }
+#message-us { padding: 20px; }
+#message-us h2 { margin-left: 20px; font-size: 20px; }
+.form-container { display: flex; max-width: 800px; margin: auto; }
+form { width: 50%; padding-right: 20px; }
+label { display: block; margin-top: 10px; font-size: 14px; }
+input[type="text"], input[type="date"], textarea { width: 100%; box-sizing: border-box; padding: 5px; border: 1px solid gray; }
+textarea { height: 60px; }
+button { width: 100%; padding: 10px; background: #ccc; border: none; margin-top: 10px; cursor: pointer; }
+.form-result { width: 40%; border: 1px solid gray; padding: 10px; font-size: 14px; }
+.form-result p { margin: 5px 0; }
+footer { text-align: right; padding: 10px; font-size: 12px; font-style: italic; }
+
+
+@media (max-width: 600px) {
+    .top-bar { flex-direction: column; }
+    nav ul { flex-direction: column; align-items: center; }
+    .hq-container { flex-direction: column; align-items: center; }
+    .form-container { flex-direction: column; }
+    form, .form-result { width: 100%; }
+}
